@@ -1,0 +1,74 @@
+{
+  "page": {
+    "title": "Simac Triangle - Innovatieve IT-oplossingen",
+    "description": "Simac Triangle biedt innovatieve IT-oplossingen en het Central Station platform voor moderne bedrijven."
+  },
+  "nav": {
+    "brand": "Simac Triangle",
+    "about": "Over ons",
+    "centralStation": "Central Station",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Wat doet Simac Triangle?",
+    "subtitle": "Wij zijn uw partner in digitale transformatie en innovatieve IT-oplossingen.",
+    "description": "Simac Triangle helpt organisaties bij het moderniseren van hun IT-infrastructuur en het optimaliseren van bedrijfsprocessen door middel van cutting-edge technologieën en ons krachtige Central Station platform.",
+    "cta": "Ontdek Central Station",
+    "contact": "Neem contact op"
+  },
+  "about": {
+    "title": "Over Simac Triangle",
+    "intro": "Als onderdeel van de Simac groep zijn wij gespecialiseerd in het leveren van innovatieve IT-oplossingen die bedrijven helpen groeien en excelleren in de digitale wereld.",
+    "service1": {
+      "title": "IT-Consulting",
+      "description": "Strategisch advies voor uw digitale transformatie en IT-roadmap."
+    },
+    "service2": {
+      "title": "Cloud Solutions",
+      "description": "Migratie en beheer van uw applicaties naar de cloud."
+    },
+    "service3": {
+      "title": "Security",
+      "description": "Bescherming van uw digitale assets en compliance."
+    }
+  },
+  "centralStation": {
+    "title": "Central Station Platform",
+    "subtitle": "Het hart van uw digitale infrastructuur",
+    "description": "Central Station is ons geavanceerde platform dat alle aspecten van uw IT-omgeving centraliseert en beheert. Van monitoring tot automatisering, van beveiliging tot rapportage - alles vanuit één centrale locatie.",
+    "feature1": "Real-time monitoring",
+    "feature2": "Geautomatiseerde workflows",
+    "feature3": "Uitgebreide rapportage",
+    "feature4": "Schaalbare architectuur",
+    "cta": "Meer informatie aanvragen"
+  },
+  "contact": {
+    "title": "Neem contact met ons op",
+    "info": {
+      "title": "Contactgegevens",
+      "address": "Adres:",
+      "phone": "Telefoon:",
+      "email": "E-mail:"
+    },
+    "form": {
+      "name": "Naam *",
+      "email": "E-mail *",
+      "company": "Bedrijf",
+      "message": "Bericht *",
+      "submit": "Verstuur bericht"
+    }
+  },
+  "footer": {
+    "copyright": "© 2024 Simac Triangle. Alle rechten voorbehouden.",
+    "privacy": "Privacy",
+    "terms": "Algemene voorwaarden"
+  },
+  "notifications": {
+    "form": {
+      "required": "Vul alle verplichte velden in.",
+      "email": "Voer een geldig e-mailadres in.",
+      "success": "Bedankt voor uw bericht! We nemen zo spoedig mogelijk contact met u op.",
+      "sending": "Versturen..."
+    }
+  }
+}

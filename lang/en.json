@@ -1,0 +1,74 @@
+{
+  "page": {
+    "title": "Simac Triangle - Innovative IT Solutions",
+    "description": "Simac Triangle provides innovative IT solutions and the Central Station platform for modern businesses."
+  },
+  "nav": {
+    "brand": "Simac Triangle",
+    "about": "About us",
+    "centralStation": "Central Station",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "What does Simac Triangle do?",
+    "subtitle": "We are your partner in digital transformation and innovative IT solutions.",
+    "description": "Simac Triangle helps organizations modernize their IT infrastructure and optimize business processes through cutting-edge technologies and our powerful Central Station platform.",
+    "cta": "Discover Central Station",
+    "contact": "Get in touch"
+  },
+  "about": {
+    "title": "About Simac Triangle",
+    "intro": "As part of the Simac group, we specialize in delivering innovative IT solutions that help businesses grow and excel in the digital world.",
+    "service1": {
+      "title": "IT Consulting",
+      "description": "Strategic advice for your digital transformation and IT roadmap."
+    },
+    "service2": {
+      "title": "Cloud Solutions",
+      "description": "Migration and management of your applications to the cloud."
+    },
+    "service3": {
+      "title": "Security",
+      "description": "Protection of your digital assets and compliance."
+    }
+  },
+  "centralStation": {
+    "title": "Central Station Platform",
+    "subtitle": "The heart of your digital infrastructure",
+    "description": "Central Station is our advanced platform that centralizes and manages all aspects of your IT environment. From monitoring to automation, from security to reporting - everything from one central location.",
+    "feature1": "Real-time monitoring",
+    "feature2": "Automated workflows",
+    "feature3": "Comprehensive reporting",
+    "feature4": "Scalable architecture",
+    "cta": "Request more information"
+  },
+  "contact": {
+    "title": "Get in touch with us",
+    "info": {
+      "title": "Contact Information",
+      "address": "Address:",
+      "phone": "Phone:",
+      "email": "Email:"
+    },
+    "form": {
+      "name": "Name *",
+      "email": "Email *",
+      "company": "Company",
+      "message": "Message *",
+      "submit": "Send message"
+    }
+  },
+  "footer": {
+    "copyright": "© 2024 Simac Triangle. All rights reserved.",
+    "privacy": "Privacy",
+    "terms": "Terms and conditions"
+  },
+  "notifications": {
+    "form": {
+      "required": "Please fill in all required fields.",
+      "email": "Please enter a valid email address.",
+      "success": "Thank you for your message! We will get back to you as soon as possible.",
+      "sending": "Sending..."
+    }
+  }
+}
